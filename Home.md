@@ -35,24 +35,14 @@ Groupdocs.Web.UI Namespace contains the Viewer class.
 Insert the following code snippet in the Razor View, which uses FileName (received from Controller on Server Side) and DivId to display the File. 
    
 ``` 
-   - @(Html.ViewerClientCode()
-
-   - .TargetElementSelector("{**#DivId**}")
-
-   - .FilePath(**FileName**)
-
-   - .ZoomToFitWidth(true)
-
-   - .Width(1200)
-
-   - .Height(900)
-
-   - .ShowThumbnails(false)
-
-   - .DownloadPdfFileIfPossible()
-
-   - .PreloadPagesCount(1)
-
-   - .UseHtmlBasedEngine())
-
+   @(Html.ViewerClientCode()
+   .TargetElementSelector("#DivId")
+   .FilePath(FileName)
+   .ZoomToFitWidth(true)
+   .Width(1200)
+   .Height(900)
+   .ShowThumbnails(false)
+   .DownloadPdfFileIfPossible()
+   .PreloadPagesCount(1)
+   .UseHtmlBasedEngine())
 ```
