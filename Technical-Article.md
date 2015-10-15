@@ -9,7 +9,7 @@ Supported file formats include: Microsoft Office/Visio/Project/Outlook documents
 ### Why Server Side Programming?
 The GroupDocs Viewer is a server side component, and displays the document based on the document name provided to it. So the same document is displayed each time the page containing the Viewer is loaded. If user wants to display another document, then the document name needs to be changed manually in the client code. To overcome this issue, I have used server side programming to dynamically load the documents based on user selection.
 
-The user uploads a document that is saved by the server side code in the local repository (Root Starage), and then displays it by using the GroupDocs Viewer component on the Client Side.
+The user uploads a document that is saved by the server side code in the local repository (Root Starage), and then displays it by using the GroupDocs Viewer component.
 
 ### Technical Details
 
@@ -31,7 +31,7 @@ Groupdocs.Web.UI Namespace contains the Viewer class.
 @Html.CreateViewerScriptLoadBlock().LoadJquery().LoadJqueryUi()
 ```
 
-#### Client Side Code To Display Document
+#### Code To Display Document In GroupDocs Viewer
 Insert the following code snippet in the Razor View, which uses FileName (received from Controller on Server Side) and DivId to display the File. 
    
 ``` 
